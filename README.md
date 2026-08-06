@@ -1,2 +1,34 @@
-# Windows-Administration
-Enterprise Windows administration, Microsoft technologies and real-world IT documentation.
+# 🖥️ Windows Administration
+
+Enterprise Windows administration documentation focused on Microsoft technologies, troubleshooting, and enterprise IT best practices.
+
+---
+
+## 📚 Topics
+
+- Windows 10 & Windows 11
+- Active Directory
+- Microsoft 365
+- Microsoft Entra ID
+- BitLocker
+- SCCM (MECM)
+- VPN
+- DNS
+- DHCP
+- Outlook
+- Teams
+- PowerShell
+- Troubleshooting
+- Best Practices
+
+---
+
+## 🎯 Purpose
+
+This repository documents real-world enterprise IT administration scenarios, technical procedures, troubleshooting guides, and best practices based on practical experience.
+
+---
+
+## 🚧 Status
+
+This project is currently under development and will be continuously updated with new documentation and practical guides.
