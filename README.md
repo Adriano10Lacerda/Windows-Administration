@@ -1,3 +1,8 @@
+![Windows](https://img.shields.io/badge/Windows-11-blue)
+![PowerShell](https://img.shields.io/badge/PowerShell-7.5-blue)
+![Microsoft365](https://img.shields.io/badge/Microsoft-365-success)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 # 🖥️ Windows Administration
 
 Enterprise Windows administration documentation focused on Microsoft technologies, troubleshooting, and enterprise IT best practices.
